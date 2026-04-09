@@ -1,0 +1,63 @@
+name: my_calendar
+description: Personal calendar app with Google Calendar & Outlook sync, rich colors, and smart repeating events.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Calendar UI
+  table_calendar: ^3.1.0
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Google auth & Calendar API
+  google_sign_in: ^6.2.1
+  googleapis: ^13.2.0
+  http: ^1.2.0
+
+  # Microsoft / Outlook auth
+  aad_oauth: ^1.2.0
+
+  # Local database
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # Color picker
+  flex_color_picker: ^3.4.1
+
+  # Date & time
+  intl: ^0.19.0
+
+  # Notifications / reminders
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+  # UI utilities
+  gap: ^3.0.1
+  shimmer: ^3.0.0
+  flutter_slidable: ^3.1.0
+  animations: ^2.0.11
+  material_symbols_icons: ^4.2783.1
+  uuid: ^4.4.0
+
+  # Icons & fonts
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  riverpod_generator: ^2.4.0
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
